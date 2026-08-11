@@ -1,5 +1,14 @@
-# Ignore prod-only maintenance files in staging
+# Ignore switcher system in staging
 index.html
-config.json
 maintenance.html
-javascript/javascript-maintenance.js
+config.json
+javascript/switcher.js
+css/style-maintenance.css
+
+# Common junk
+.DS_Store
+Thumbs.db
+node_modules/
+.vscode/
+.idea/
+*.log
