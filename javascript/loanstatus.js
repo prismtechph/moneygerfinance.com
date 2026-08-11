@@ -38,7 +38,7 @@ const prefix = "LOAN-";
 
 document.getElementById("txnInput").addEventListener("input", function(e) {
   if (!this.value.startsWith(prefix)) {
-    this.value = prefix; // restore prefix if user tries to delete it
+    this.value = prefix;
   }
 });
 

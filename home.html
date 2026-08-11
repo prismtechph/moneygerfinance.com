@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D'Moneyger Loan Services</title>
+  <link rel="icon" type="image/png" sizes="512x512" href="image/dmoneyger-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <main>
+    <div class="floating-box">
+      <div class="logo-heading">
+        <img src="image/dmoneyger-logo.png" alt="D'Moneyger Logo" class="main-logo">
+        <h1>Empowering Your Finances</h1>
+      </div>
+      <h4>
+        Welcome to <b>D'Moneyger</b> Loan Services <br>
+        One Call, One Solution.
+      </h4>
+      <p class="p1"><b>Need Instant CASH?</b> </p>
+      <p class="p2"> MADALI • MABILIS • SIGURADO</p>
+    <div class="auth-buttons" id="apply">
+      <button class="signup-btn" onclick="location.href='html/apply.html'">APPLY LOAN</button>
+      <button class="home-btn" onclick="location.href='html/loans.html'">LOAN TYPE</button>
+    </div>
+  
+    <!-- View Status Section -->
+    <div class="loan-status">
+    <!--  <h1 class="loan-heading">Loan Status</h1> -->
+    <h3>Enter your Transaction ID:</h3>
+
+    <div class="status-box">
+      <input type="text" id="txnInput" value="LOAN-" maxlength="11">
+      <button class="signup-btn" onclick="lookupStatus()">View Status</button>
+    </div>
+
+
+    <div class="status-box">
+      <p><strong>Loan Number:</strong> <span id="transactionId"></span></p>
+      <p><strong>Status:</strong> <span id="status"></span></p>
+      <p><strong>Next Payment Due:</strong> <span id="nextPayment"></span></p>
+    </div>
+  </div>
+
+<!-- Features Section -->
+  <div class="features">
+    <div class="feature"><span class="icon">⚡</span> Fast Approval</div>
+        <div class="divider"></div>
+        <div class="feature"><span class="icon">🚫💵</span> No Advance Payment</div>
+        <div class="divider"></div>
+        <div class="feature"><span class="icon">💳</span> Easy Credit</div>
+    </div>
+
+  <div class="call-us">
+      <h3>📞 Call Us</h3>
+      <p><b>Phone:</b> <a href="tel:+639123456789">+63 912 345 6789</a></p>
+  </div>
+</div>
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="javascript/footer.js" defer></script>
+<script src="javascript/loanstatus.js" defer></script>
+</body>
+</html>

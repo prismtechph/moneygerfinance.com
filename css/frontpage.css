@@ -1,0 +1,51 @@
+
+html, body {
+  height: 100%;
+  display: flex;
+/*  background: #0a0a23; */
+  background: linear-gradient(90deg, var(--green), var(--blue));
+}
+
+.loader-container {
+  text-align: center;
+}
+
+.peso-sign {
+  font-size: 80px;
+  font-weight: bold;
+  color: #FFD700;
+  margin-bottom: 20px;
+}
+
+/* Peso Loader */
+.peso-loader {
+  font-size: 80px;
+  font-weight: bold;
+  color: #FBB040;
+  text-align: center;
+  margin-top: 20%;
+}
+
+/* Loading Bar */
+.loading-bar {
+  width: 175px;
+  max-width: 300px;
+  height: 20px;
+  background: rgba(255, 215, 0, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 20px auto;
+}
+
+.progress {
+  height: 100%;
+  width: 0;
+  background: #FBB040;
+  animation: load 3s linear forwards;
+}
+
+@keyframes load {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
