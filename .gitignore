@@ -1,0 +1,5 @@
+# Ignore prod-only maintenance files in staging
+index.html
+config.json
+maintenance.html
+javascript/javascript-maintenance.js
