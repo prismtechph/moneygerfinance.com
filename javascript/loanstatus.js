@@ -22,11 +22,10 @@ function fetchStatus(transactionId) {
         } else {
           document.getElementById("status").style.color = "gray";
         }
-      } else {
-        document.getElementById("status").textContent = "Not Found";
       }
-
-      document.getElementById("nextPayment").textContent = "To be scheduled";
+        document.getElementById("status").textContent = "Not Found";
+      //}
+        // document.getElementById("nextPayment").textContent = "To be scheduled";
     })
     .catch(err => {
       console.error(err);
